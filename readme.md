@@ -1,4 +1,4 @@
-### Hi there, I'm Shaul Rachmani (Darkrain) 👋
+### Hi there, I'm Shaul Rachmani 👋
 
 Security Researcher @ **CyberArk Labs**.
 
